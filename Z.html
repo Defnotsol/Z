@@ -1,0 +1,177 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>For My Pookiee 💌</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: 'Georgia', serif;
+                background: linear-gradient(to right, #ffe6f0, #fff0f5);
+                color: #a3005f;
+                text-align: center;
+            }
+
+            .intro {
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background: #fff0f8;
+            }
+
+            .intro h1 {
+                font-size: 3em;
+                animation: pulse 1.5s infinite;
+            }
+
+            .intro p {
+                font-size: 1.3em;
+                margin-top: 20px;
+            }
+
+            .start-btn {
+                margin-top: 30px;
+                padding: 15px 30px;
+                font-size: 1.2em;
+                background-color: #ff99cc;
+                color: white;
+                border: none;
+                border-radius: 10px;
+                cursor: pointer;
+                transition: background-color 0.3s;
+            }
+
+            .start-btn:hover {
+                background-color: #ff66b2;
+            }
+
+            .letter-container {
+                display: none;
+                animation: fadeIn 2s ease forwards;
+                padding: 40px;
+            }
+
+            @keyframes pulse {
+                0% { transform: scale(1); }
+                50% { transform: scale(1.1); }
+                100% { transform: scale(1); }
+            }
+
+            @keyframes fadeIn {
+                0% { opacity: 0; transform: translateY(30px); }
+                100% { opacity: 1; transform: translateY(0); }
+            }
+
+            .letter {
+                background: white;
+                padding: 30px;
+                margin: 30px auto;
+                max-width: 650px;
+                border-radius: 20px;
+                box-shadow: 0 0 25px rgba(255, 105, 180, 0.3);
+            }
+
+            h2 {
+                font-size: 2em;
+                margin-bottom: 20px;
+            }
+
+            p {
+                font-size: 1.2em;
+                line-height: 1.8;
+            }
+
+            .heart {
+                font-size: 3em;
+                cursor: pointer;
+                animation: pulse 1.2s infinite;
+                margin-top: 20px;
+            }
+
+            .emoji-line {
+                font-size: 1.5em;
+                margin: 20px 0;
+            }
+
+            .signature {
+                margin-top: 30px;
+                font-style: italic;
+                font-size: 1.3em;
+            }
+
+            #surprise {
+                display: none;
+                margin-top: 30px;
+                background-color: #ffe0f0;
+                padding: 20px;
+                border-radius: 15px;
+                font-size: 1.2em;
+                color: #b30059;
+            }
+        </style>
+        <script>
+            function showLetter() {
+                document.querySelector('.intro').style.display = 'none';
+                document.querySelector('.letter-container').style.display = 'block';
+            }
+
+            function showSurprise() {
+                document.getElementById("surprise").style.display = "block";
+            }
+        </script>
+    </head>
+    <body>
+
+    <!-- Background Music -->
+    <audio id="bgmusic" loop>
+        <source src="https://open.spotify.com/track/3CeCwYWvdfXbZLXFhBrbnf?si=af7c0880c8b64d06" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+        <!-- Intro Surprise -->
+        <div class="intro">
+            <h1> Hello My Baby </h1>
+            <p>I made something just for you... a little surprise hehehe 💌</p>
+            <button class="start-btn" onclick="showLetter()">Click to Open Your Letter 💕</button>
+        </div>
+
+        <!-- Love Letter Section -->
+        <div class="letter-container">
+            <h2>Happy Girlfriend Day 💕</h2>
+
+            <div class="letter">
+                <div class="emoji-line">💌💍💗</div>
+
+
+                <p>Dear Baby Z Yanna, 🌸</p>
+
+                <p>On this special day — <strong>Girlfriend Day</strong> — I want to remind you how much you mean to me, not just today on National Girlfriend Day, but every single day we’re together. </p>
+
+                <p>You’re the one who brings peace to my chaos, laughter to my quiet moments, and strength when I need it most. </p>
+
+                <p>Your love has made me a better person, and I’m endlessly grateful for your patience, your warmth, and your heart. </p>
+
+                <p>No matter what life throws our way, I’ll always choose you. Thank you for being you my favorite person, my partner, my everything. </p>
+
+                <div class="heart" onclick="showSurprise()"> Click here Babyy </div>
+
+                <div id="surprise">
+                    🎉 Surprise! 🎉<br><br>
+                    I’ve got something I need to say, and I hope it makes you smile every single day I wake up grateful that you’re mine. <br><br>
+                    You’re the most beautiful part of my life, and I honestly don’t know how I got so lucky to have someone as kind, strong, funny, and loving as you. <br><br>
+                    Whether we’re laughing until we can’t breathe or just sitting in silence, every moment with you feels right. You make my heart full, and I hope you never forget how much you mean to me.
+                </div>
+
+                <div class="emoji-line">💋💕💓🦋🎀</div>
+
+                <div class="signature">
+                    Forever yours,<br>
+                    [CHARKS :3] 💌
+                </div>
+            </div>
+        </div>
+
+    </body>
+    </html>
